@@ -17,7 +17,7 @@
 ## Logo
 
 ### Primary mark
-The Pulse Promotions SA mark combines a pulse/heartbeat line with a soft circular field, representing energy, momentum, and connection. The gradient moves from Pulse Purple to Pulse Blue.
+The Pulse Promotions SA mark combines a pulse/heartbeat line with a soft circular field, representing energy, momentum, and connection. The gradient moves from Pulse Plum to Warm Clay.
 
 **Files:**
 - `brand/logo.svg` - primary icon/mark
@@ -37,19 +37,23 @@ Use the wordmark as: **Pulse Promotions** + **SA** badge/suffix.
 
 | Name | Hex | RGB | Use |
 |---|---|---|---|
-| Pulse Purple | `#6D28D9` | 109, 40, 217 | Primary accent, CTAs, highlights, links/active states |
-| Pulse Purple Deep | `#5B21B6` | 91, 33, 182 | Hover/darker accent states |
-| Pulse Blue | `#2563EB` | 37, 99, 235 | Secondary accent, gradients, supporting highlights |
-| Ink | `#141726` | 20, 23, 38 | Primary dark, headings, footer, strong panels |
-| Text | `#2B3145` | 43, 49, 69 | Body text |
-| Muted | `#636C82` | 99, 108, 130 | Secondary text, captions |
-| Line | `#DDDFEA` | 221, 223, 234 | Borders, dividers |
-| Background | `#FBFBFE` | 251, 251, 254 | Page background |
-| Background Alt | `#F3F4FB` | 243, 244, 251 | Alternate section background |
+| Pulse Plum | `#614051` | 97, 64, 81 | Primary accent, CTAs, highlights, links/active states |
+| Pulse Plum Deep | `#4A303D` | 74, 48, 61 | Hover/darker accent states |
+| Warm Clay | `#A86E5F` | 168, 110, 95 | Secondary accent, gradients, supporting highlights |
+| Plum Soft | `#F5EAEE` | 245, 234, 238 | Tinted backgrounds, badges, quiet accents |
+| Ink | `#241A1F` | 36, 26, 31 | Primary dark, headings, footer, strong panels |
+| Text | `#3D3137` | 61, 49, 55 | Body text |
+| Muted | `#6F6369` | 111, 99, 105 | Secondary text, captions |
+| Line | `#E8DDE0` | 232, 221, 224 | Borders, dividers |
+| Background | `#FCFAF9` | 252, 250, 249 | Page background |
+| Background Alt | `#F7F1EF` | 247, 241, 239 | Alternate section background |
 | White | `#FFFFFF` | 255, 255, 255 | Cards, surfaces, text on dark |
 
-**Gradient:** `linear-gradient(135deg, #6D28D9, #2563EB)`  
+**Gradient:** `linear-gradient(135deg, #614051, #A86E5F)`  
 Use sparingly for the logo, key accents, and signature details - not as a default fill for every element.
+
+**Dark section gradient:** `linear-gradient(125deg, #1B1318, #2A1B22 56%, #3D2832)`  
+Used for the Services and Clients bands. Keep text white or rose on these panels.
 
 ## Typography
 
@@ -92,9 +96,9 @@ Use sparingly for the logo, key accents, and signature details - not as a defaul
 
 ## Digital applications
 
-- **Website:** Clean white layout, ink text, purple/blue accents, formal heading typography.
+- **Website:** Clean white layout, ink text, plum/clay accents, formal heading typography.
 - **Social media:** Use the Pulse mark, brand gradient sparingly, and consistent typography. Confirm final Instagram handle before publishing.
-- **Documents/quotes:** Use Playfair Display for headings, Manrope for body, plenty of white space, and purple/blue accent lines.
+- **Documents/quotes:** Use Playfair Display for headings, Manrope for body, plenty of white space, and plum/clay accent lines.
 
 ## Contact (current)
 
